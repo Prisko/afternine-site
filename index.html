@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23ff3b4e'%3EA9%3C/text%3E%3C/svg%3E">
 <script src="lang.js" defer></script>
+<script src="demo.js" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -38,11 +39,18 @@
 
   <main>
     <section class="hero">
-      <div class="hero-text">
+      <div class="hero-copy">
         <h1 lang="nl">Wat gebeurt er <span>vanavond?</span></h1>
         <h1 lang="en">What’s on <span>tonight?</span></h1>
-        <p lang="nl">AfterNine toont feestjes, fuiven en clubavonden in je buurt. Filter op vandaag of dit weekend, zie wie er draait en laat weten dat je gaat.</p>
-        <p lang="en">AfterNine shows parties, student nights and club events near you. Filter by tonight or this weekend, see the line-up and let people know you’re going.</p>
+        <p class="lead" lang="nl">Alle feestjes, fuiven en clubavonden in Gent, in één app.</p>
+        <p class="lead" lang="en">Every party, student night and club event in Ghent, in one app.</p>
+
+        <ol class="steps" aria-label="Zo werkt het / How it works">
+          <li><button type="button" data-step="1"><b>1</b><span lang="nl">Kies je avond</span><span lang="en">Pick your night</span><small><span lang="nl">Vanavond, dit weekend of gratis</span><span lang="en">Tonight, this weekend or free</span></small></button></li>
+          <li><button type="button" data-step="2"><b>2</b><span lang="nl">Kies een feestje</span><span lang="en">Pick a party</span><small><span lang="nl">Zie wie er draait en hoe laat</span><span lang="en">See who’s playing and when</span></small></button></li>
+          <li><button type="button" data-step="3"><b>3</b><span lang="nl">Tik op “Ik ga”</span><span lang="en">Tap “I’m going”</span><small><span lang="nl">En vind het later snel terug</span><span lang="en">And find it again in a tap</span></small></button></li>
+        </ol>
+
         <div class="badges">
           <span class="badge primary">
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>
@@ -55,29 +63,66 @@
         </div>
       </div>
 
-      <div class="phone" aria-hidden="true">
-        <div class="head" lang="nl">Wat gebeurt er <span>vanavond?</span></div>
-        <div class="head" lang="en">What’s on <span>tonight?</span></div>
-        <div class="card"><div class="date" style="background: var(--accent)"><i lang="nl">vr</i><i lang="en">fri</i><b>28</b></div><div class="info"><span class="genre">Techno</span><span class="title">Warehouse Night</span><span class="meta">Gent · 23:00</span></div></div>
-        <div class="card"><div class="date" style="background: var(--purple)"><i lang="nl">za</i><i lang="en">sat</i><b>29</b></div><div class="info"><span class="genre" lang="nl">Studentenfuif</span><span class="genre" lang="en">Student party</span><span class="title">Winterfuif</span><span class="meta">Gent · 22:00</span></div></div>
-        <div class="card"><div class="date" style="background: var(--cyan)"><i lang="nl">za</i><i lang="en">sat</i><b>29</b></div><div class="info"><span class="genre">Hiphop</span><span class="title">Bars &amp; Bass</span><span class="meta">Gent · 22:30</span></div></div>
+      <div class="stage" aria-hidden="true">
+        <div class="phone" data-state="1">
+          <div class="screen">
+            <div class="statusbar"><span>21:41</span><span class="notch"></span><span>5G</span></div>
+            <div class="head">
+              <span class="h-tonight"><span lang="nl">Vanavond in <em>Gent</em></span><span lang="en">Tonight in <em>Ghent</em></span></span>
+              <span class="h-weekend"><span lang="nl">Dit weekend in <em>Gent</em></span><span lang="en">This weekend in <em>Ghent</em></span></span>
+            </div>
+            <div class="chips">
+              <span class="chip c-tonight"><span lang="nl">Vanavond</span><span lang="en">Tonight</span></span>
+              <span class="chip c-weekend"><span lang="nl">Dit weekend</span><span lang="en">This weekend</span></span>
+              <span class="chip"><span lang="nl">Gratis</span><span lang="en">Free</span></span>
+            </div>
+            <ul class="list">
+            <li class="ev pick"><div class="date" style="background:var(--accent)"><i lang="nl">vr</i><i lang="en">fri</i><b>28</b></div><div class="info"><span class="genre" lang="nl">Techno</span><span class="genre" lang="en">Techno</span><span class="title">Warehouse Night</span><span class="meta">Gent, 23:00</span></div></li>
+            <li class="ev "><div class="date" style="background:var(--yellow)"><i lang="nl">vr</i><i lang="en">fri</i><b>28</b></div><div class="info"><span class="genre" lang="nl">House</span><span class="genre" lang="en">House</span><span class="title">Kelder Disco</span><span class="meta">Gent, 22:00</span></div></li>
+            <li class="ev"><div class="date" style="background:var(--cyan)"><i lang="nl">vr</i><i lang="en">fri</i><b>28</b></div><div class="info"><span class="genre">Latin</span><span class="title">Salsa Social</span><span class="meta">Gent, 21:30</span></div></li>
+            <li class="ev wk"><div class="date" style="background:var(--purple)"><i lang="nl">za</i><i lang="en">sat</i><b>29</b></div><div class="info"><span class="genre" lang="nl">Studentenfuif</span><span class="genre" lang="en">Student party</span><span class="title">Winterfuif</span><span class="meta">Gent, 22:00</span></div></li>
+            <li class="ev wk"><div class="date" style="background:var(--accent)"><i lang="nl">za</i><i lang="en">sat</i><b>29</b></div><div class="info"><span class="genre" lang="nl">Hiphop</span><span class="genre" lang="en">Hiphop</span><span class="title">Bars &amp; Bass</span><span class="meta">Gent, 22:30</span></div></li>
+            </ul>
+
+            <div class="sheet">
+              <div class="sheet-art"><span>Warehouse<br>Night</span></div>
+              <div class="sheet-body">
+                <span class="genre">Techno</span>
+                <span class="sheet-title">Warehouse Night</span>
+                <span class="meta"><span lang="nl">Vrijdag 28, 23:00 tot 06:00</span><span lang="en">Friday 28, 23:00 to 06:00</span></span>
+                <span class="lineup">Charlotte K, Nuno, Mira B2B Joost</span>
+                <div class="going-row">
+                  <span class="count"><b class="n-before">142</b><b class="n-after">143</b> <span lang="nl">gaan</span><span lang="en">going</span></span>
+                  <span class="go-btn"><span class="go-off"><span lang="nl">Ik ga</span><span lang="en">I’m going</span></span><span class="go-on"><span lang="nl">Je gaat</span><span lang="en">You’re going</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M4 12.5l5 5L20 6.5"/></svg></span></span>
+                </div>
+              </div>
+            </div>
+            <div class="toast"><span lang="nl">Bewaard in “Ik ga”</span><span lang="en">Saved to “I’m going”</span></div>
+          </div>
+          <span class="finger"></span>
+        </div>
       </div>
     </section>
 
-    <section class="features" aria-label="Functies">
-      <div class="feature"><div class="dot" style="background: var(--accent)"></div>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track">
+      <span>Techno</span><span><span lang="nl">Studentenfuif</span><span lang="en">Student party</span></span><span>Hiphop</span><span>House</span><span>Drum &amp; bass</span><span>Afro</span><span><span lang="nl">Gratis</span><span lang="en">Free</span></span><span>Disco</span><span>R&amp;B</span><span>Latin</span>
+      <span>Techno</span><span><span lang="nl">Studentenfuif</span><span lang="en">Student party</span></span><span>Hiphop</span><span>House</span><span>Drum &amp; bass</span><span>Afro</span><span><span lang="nl">Gratis</span><span lang="en">Free</span></span><span>Disco</span><span>R&amp;B</span><span>Latin</span>
+    </div></div>
+
+    <section class="features" aria-label="Functies / Features">
+      <div class="feature"><span class="ico" style="background:var(--accent)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span>
         <h3 lang="nl">Ontdek events</h3><h3 lang="en">Discover events</h3>
         <p lang="nl">Zoek op club, artiest of genre en filter op vandaag, dit weekend of gratis.</p>
         <p lang="en">Search by club, artist or genre and filter by tonight, this weekend or free.</p></div>
-      <div class="feature"><div class="dot" style="background: var(--purple)"></div>
+      <div class="feature"><span class="ico" style="background:var(--purple)"><svg viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7"/></svg></span>
         <h3 lang="nl">Ik ga</h3><h3 lang="en">I’m going</h3>
         <p lang="nl">Bewaar de feestjes waar je naartoe gaat en vind ze snel terug.</p>
         <p lang="en">Save the parties you’re going to and find them again in a tap.</p></div>
-      <div class="feature"><div class="dot" style="background: var(--cyan)"></div>
+      <div class="feature"><span class="ico" style="background:var(--cyan)"><svg viewBox="0 0 24 24"><circle cx="8" cy="14" r="4"/><path d="M11 11l8-8M16 6l3 3"/></svg></span>
         <h3 lang="nl">Snel inloggen</h3><h3 lang="en">Quick sign-in</h3>
         <p lang="nl">Met e-mail, Google, Facebook of Discord.</p>
         <p lang="en">With email, Google, Facebook or Discord.</p></div>
-      <div class="feature"><div class="dot" style="background: var(--yellow)"></div>
+      <div class="feature"><span class="ico" style="background:var(--yellow)"><svg viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/></svg></span>
         <h3 lang="nl">Licht of donker</h3><h3 lang="en">Light or dark</h3>
         <p lang="nl">In het Nederlands of Engels, in de stijl die jij wil.</p>
         <p lang="en">In Dutch or English, in the look you like.</p></div>
