@@ -1,47 +1,50 @@
-# AfterNine brand
+# AfterNine huisstijl
 
-The full guide is `index.html` in this folder, live at [afternine.xyz/brand/](https://afternine.xyz/brand/).
+Nederlands · [English](README.en.md)
+
+De volledige huisstijlgids is `index.html` in deze map, live op [afternine.xyz/brand/](https://afternine.xyz/brand/).
 
 ## Logo: Wijzer
 
-A 9 whose round top is a clock, with the hour hand just past nine.
+Een negen waarvan de bol een klok is, met de uurwijzer net voorbij negen.
 
-| File | Use |
+| Bestand | Gebruik |
 |---|---|
-| `logo/logo-on-dark.svg` | Default: red mark, white name, on black |
-| `logo/logo-on-light.svg` | On white or light backgrounds |
-| `logo/logo-white.svg`, `logo/logo-black.svg` | One colour, on red or on photos |
-| `logo/logo-stacked-on-dark.svg`, `logo/logo-stacked-on-light.svg` | Square spaces |
-| `logo/mark-red.svg` (+ white, black) | The 9 alone, once the name is already visible |
-| `logo/mark-small-red.svg` | The 9 below 32px (thicker hand) |
-| `icons/app-icon.svg`, `icons/app-icon-1024.png` | App store icon |
-| `icons/app-icon-red.svg` | Red variant for stickers and launch posts |
-| `icons/icon-maskable-*.png` | Android adaptive icons |
+| `logo/logo-on-dark.svg` | Standaard: rood beeldmerk, witte naam, op zwart |
+| `logo/logo-on-light.svg` | Op wit of een lichte achtergrond |
+| `logo/logo-white.svg`, `logo/logo-black.svg` | Eén kleur, op rood of op foto's |
+| `logo/logo-stacked-on-dark.svg`, `logo/logo-stacked-on-light.svg` | Vierkante vlakken |
+| `logo/mark-red.svg` (+ white, black) | De negen alleen, als de naam al in beeld staat |
+| `logo/mark-small-red.svg` | De negen onder 32 pixels (dikkere wijzer) |
+| `icons/app-icon.svg`, `icons/app-icon-1024.png` | Icoon voor de app stores |
+| `icons/app-icon-red.svg` | Rode versie voor stickers en lanceringsposts |
+| `icons/icon-maskable-*.png` | Aanpasbare iconen voor Android |
 
-All SVGs are outlined, so no fonts are needed. PNGs marked `@4x` are 4x the SVG size.
+Alle SVG-bestanden hebben omgezette letters, dus je hebt geen lettertypes nodig. PNG-bestanden met `@4x` zijn vier keer zo groot als de SVG.
 
-Rules: keep clear space equal to the height of the clock's round top on every side. Logo at least 96px wide, mark at least 16px. Never rotate the 9 or move the hand, no glow or gradients, red mark never on the genre colours. The logo is lowercase; in running text write AfterNine.
+Regels: laat aan elke kant evenveel ruimte vrij als de hoogte van de klok. Het logo is minstens 96 pixels breed, de negen alleen minstens 16 pixels. Draai de negen nooit en verplaats de wijzer niet, geen gloed of verloop, het rode beeldmerk nooit op de genrekleuren. Het logo is in kleine letters; in lopende tekst schrijf je AfterNine.
 
-## Colours
+## Kleuren
 
-| Name | Hex | Use |
+| Naam | Hex | Gebruik |
 |---|---|---|
-| Nacht | `#0A0A0B` | Background, about 80% |
-| Stempelrood | `#F23A2B` | Accent, under 10%: one thing per screen |
-| Tl-wit | `#F4F2EE` | Text |
-| Rook | `#141416` / `#1D1D20` | Cards, surfaces |
-| Genre colours | `#A259FF` `#4DD8FF` `#FFE066` | Event date tiles only |
+| Nacht | `#0A0A0B` | Achtergrond, ongeveer 80% |
+| Stempelrood | `#F23A2B` | Accent, minder dan 10%: één ding per scherm |
+| Tl-wit | `#F4F2EE` | Tekst |
+| Rook | `#141416` / `#1D1D20` | Kaarten, vlakken |
+| Genrekleuren | `#A259FF` `#4DD8FF` `#FFE066` | Alleen op de datumtegels van events |
 
-## Type
+## Letters
 
-- **Archivo** for headlines and numbers: width 70 to 80, weight 800 to 850, tracking -1.5%, sentence case.
-- **Inter** for body text and UI.
+- **Archivo** voor titels en cijfers: breedte 70 tot 80, gewicht 800 tot 850, spatiëring -1,5%, alleen een hoofdletter vooraan.
+- **Inter** voor lopende tekst en de app.
 
-Both are free on Google Fonts.
+Beide zijn gratis via Google Fonts.
 
-## Voice
+## Toon
 
-Dutch first, "je" not "u", short sentences. Facts first: what, where, what time, how much. Use Ghent words (Overpoort, 21u, fuif). No hype, no emoji, no rows of exclamation marks.
+Je, niet u. Korte zinnen. Feiten eerst: wat, waar, hoe laat, hoeveel. Gebruik Gentse woorden (Overpoort, 21u, fuif). Geen hype, geen emoji, geen rij uitroeptekens.
 
-- Say: "Vanavond 14 feestjes in Gent. 3 zijn gratis." Not: "Ontdek de ultieme nightlife-ervaring!"
-- Say: "Deuren 23u. €8 aan de deur." Not: "Mis dit absoluut niet!!! 🔥"
+- Wel: "Vanavond 14 feestjes in Gent. 3 zijn gratis." Niet: "Ontdek de ultieme nachtleven-ervaring!"
+- Wel: "Deuren 23u. €8 aan de deur." Niet: "Mis dit absoluut niet!!! 🔥"
+- Wel: "Nog niets in je buurt. Bekijk heel Gent." Niet: "Ontgrendel onvergetelijke nachten bij jou in de buurt."
