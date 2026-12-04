@@ -27,7 +27,8 @@ Alle pagina's zijn tweetalig (Nederlands en Engels). `lang.js` kiest de taal in 
 ├── favicon.ico/.svg   browsericoon
 ├── apple-touch-icon.png  icoon voor iPhone-startscherm
 ├── site.webmanifest   naam en iconen voor Android
-├── og-image.png       voorbeeldafbeelding voor links op sociale media (1200×630)
+├── og-image.png       voorbeeldafbeelding voor gedeelde links, Engels (1200×630)
+├── og-image-nl.png    dezelfde, Nederlands (gebruikt door /brand/)
 ├── CNAME              eigen domein voor GitHub Pages
 └── .nojekyll          Jekyll uitschakelen
 ```
