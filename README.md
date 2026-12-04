@@ -22,6 +22,11 @@ Alle pagina's zijn tweetalig (Nederlands en Engels). `lang.js` kiest de taal in 
 ├── voorwaarden.html   gebruiksvoorwaarden
 ├── style.css          gedeelde opmaak (zwarte achtergrond, rode accentkleur)
 ├── lang.js            taalkeuze NL/EN
+├── demo.js            geanimeerde app-demo op de landingspagina
+├── brand/             merkgids, logo's en app-iconen (zie brand/README.md)
+├── favicon.ico/.svg   browsericoon
+├── apple-touch-icon.png  icoon voor iPhone-startscherm
+├── site.webmanifest   naam en iconen voor Android
 ├── og-image.png       voorbeeldafbeelding voor links op sociale media (1200×630)
 ├── CNAME              eigen domein voor GitHub Pages
 └── .nojekyll          Jekyll uitschakelen
