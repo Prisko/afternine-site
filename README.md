@@ -22,6 +22,7 @@ Alle pagina's zijn tweetalig (Nederlands en Engels). `lang.js` kiest de taal in 
 ├── voorwaarden.html   gebruiksvoorwaarden
 ├── style.css          gedeelde opmaak (zwarte achtergrond, rode accentkleur)
 ├── lang.js            taalkeuze NL/EN
+├── og-image.png       voorbeeldafbeelding voor links op sociale media (1200×630)
 ├── CNAME              eigen domein voor GitHub Pages
 └── .nojekyll          Jekyll uitschakelen
 ```
